@@ -1,0 +1,16 @@
+{
+  "name": "dawn-zeta HentaiPark 第三方仓库",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "tangxinvlog",
+      "name": "糖心Vlog",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "description": "糖心Vlog 原创成人视频，支持精选推荐、搜索与 HLS 播放",
+      "url": "https://raw.githubusercontent.com/dawn-zeta/hentai-park-sources/1d82b737d6a444941cab5fdd63cfd4f7040071d2/tangxinvlog.js",
+      "sha256": "bd3288524bab341647969c0d6f27e0830bbe81d20b3e1dcb68b8fcb39e4287bb",
+      "apiVersion": 2
+    }
+  ]
+}
