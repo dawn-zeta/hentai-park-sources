@@ -28,4 +28,4 @@ https://raw.githubusercontent.com/dawn-zeta/hentai-park-sources/main/index.json
 
 ## 来源与许可
 
-插件脚本来自 [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)（对应上游 [PR #145](https://github.com/twobirdsfly/Hentai-Park/pull/145)），本仓库依据 AGPL-3.0 分发，许可证见 [LICENSE](LICENSE)。
+插件脚本由本仓库作者贡献至 [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)（对应上游 [PR #145](https://github.com/twobirdsfly/Hentai-Park/pull/145)）；上游仓库按其 AGPL-3.0 许可分发，本仓库依据 MITNC-1.0（MIT + NO CLAUDE License）分发，许可证见 [LICENSE](LICENSE)。
